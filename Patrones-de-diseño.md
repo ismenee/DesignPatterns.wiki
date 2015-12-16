@@ -1,0 +1,1 @@
+Para un sistema dado, un arquitecto tiene un conjunto de atributos de calidad para tomar en consideración y satisfacer con los conceptos de diseño. Los conceptos de diseño evitan "reinventar la rueda" en el diseño de la arquitectura software. 
